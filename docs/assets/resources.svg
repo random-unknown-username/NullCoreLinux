@@ -1,24 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 418" width="1200" height="418" role="img" font-family="DejaVu Sans Mono, monospace"><title>XC7Z010-1 / mapped resources — v5e  ·  nextpnr-xilinx</title>
-<rect x="0" y="0" width="1200.00" height="418" rx="0" fill="#FAFAFA"/>
-<rect x="40" y="31" width="6.00" height="32" rx="0" fill="#2563EB"/>
-<text x="62" y="56" font-size="26" fill="#18181B" font-weight="700" text-anchor="start">XC7Z010-1 / mapped resources</text>
-<text x="1160" y="53" font-size="16" fill="#0F766E" font-weight="700" text-anchor="end">v5e  ·  nextpnr-xilinx</text>
-<rect x="40" y="83" width="1120.00" height="1" rx="0" fill="#CBD5E1"/>
-<text x="40" y="130" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">Flip-flops</text>
-<rect x="322" y="114" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
-<rect x="322" y="114" width="105.45" height="20" rx="3" fill="#2563EB"/>
-<text x="1160" y="130" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">6,478 / 35,200</text>
-<text x="40" y="190" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">36 Kb block RAM</text>
-<rect x="322" y="174" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
-<rect x="322" y="174" width="124.15" height="20" rx="3" fill="#0F766E"/>
-<text x="1160" y="190" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">13 / 60</text>
-<text x="40" y="250" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">18 Kb block RAM</text>
-<rect x="322" y="234" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
-<rect x="322" y="234" width="100.28" height="20" rx="3" fill="#0F766E"/>
-<text x="1160" y="250" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">21 / 120</text>
-<text x="40" y="310" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">DSP slices</text>
-<rect x="322" y="294" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
-<rect x="322" y="294" width="78.79" height="20" rx="3" fill="#475569"/>
-<text x="1160" y="310" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">11 / 80</text>
-<text x="40" y="392" font-size="15" fill="#475569" font-weight="400" text-anchor="start">The two RAM rows share capacity. Two 18 Kb blocks use one 36 Kb site. See results/xc7.log for timing.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="457" viewBox="0 0 1100 457" role="img" aria-labelledby="title desc" font-family="Liberation Sans, Arial, sans-serif">
+<title id="title">FPGA resource usage — XC7Z010-1   /   v5e   /   nextpnr-xilinx</title>
+<desc id="desc">The two block RAM rows share physical sites. One 36 Kb site can hold two 18 Kb blocks.</desc>
+<rect x="0" y="0" width="1100.00" height="457" rx="0" fill="#131416" stroke="none"/>
+<rect x="10" y="10" width="1080.00" height="437" rx="18" fill="#1b1c1f" stroke="#a5a7aa"/>
+<text x="36" y="51" text-anchor="start" fill="#ffffff" font-weight="700" font-size="28">FPGA resource usage</text>
+<text x="1063" y="49" text-anchor="end" fill="#ffffff" font-weight="400" font-size="19">XC7Z010-1   /   v5e   /   nextpnr-xilinx</text>
+<text x="52" y="94" text-anchor="start" fill="#dce1e9" font-weight="700" font-size="17">Resource</text>
+<text x="325" y="94" text-anchor="end" fill="#dce1e9" font-weight="700" font-size="17">Primitive</text>
+<text x="1045" y="94" text-anchor="end" fill="#dce1e9" font-weight="700" font-size="17">Used / available</text>
+<text x="362.0" y="94" text-anchor="middle" fill="#dce1e9" font-weight="400" font-size="16">0%</text>
+<text x="488.25" y="94" text-anchor="middle" fill="#dce1e9" font-weight="400" font-size="16">25%</text>
+<text x="614.5" y="94" text-anchor="middle" fill="#dce1e9" font-weight="400" font-size="16">50%</text>
+<text x="740.75" y="94" text-anchor="middle" fill="#dce1e9" font-weight="400" font-size="16">75%</text>
+<text x="867.0" y="94" text-anchor="middle" fill="#dce1e9" font-weight="400" font-size="16">100%</text>
+<rect x="30" y="109" width="1040.00" height="66" rx="18" fill="#1d2a3e" stroke="none"/>
+<text x="52" y="149.0" text-anchor="start" fill="#ffffff" font-weight="700" font-size="21">Flip-flops</text>
+<text x="325" y="149" text-anchor="end" fill="#ffffff" font-weight="400" font-size="19">SLICE_FFX</text>
+<rect x="362" y="129" width="505.00" height="26" rx="0" fill="#15191f" stroke="#737b87"/>
+<rect x="488.25" y="130" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="614.5" y="130" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="740.75" y="130" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="362" y="129" width="92.94" height="26" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="1045" y="149" text-anchor="end" fill="#ffffff" font-weight="700" font-size="21">6,478 / 35,200</text>
+<rect x="30" y="185" width="1040.00" height="120" rx="18" fill="#312809" stroke="none"/>
+<text x="52" y="252.0" text-anchor="start" fill="#ffffff" font-weight="700" font-size="21">Block RAM</text>
+<text x="325" y="225" text-anchor="end" fill="#ffffff" font-weight="400" font-size="19">RAMB36E1</text>
+<rect x="362" y="205" width="505.00" height="26" rx="0" fill="#15191f" stroke="#737b87"/>
+<rect x="488.25" y="206" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="614.5" y="206" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="740.75" y="206" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="362" y="205" width="109.42" height="26" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="1045" y="225" text-anchor="end" fill="#ffffff" font-weight="700" font-size="21">13 / 60</text>
+<text x="325" y="279" text-anchor="end" fill="#ffffff" font-weight="400" font-size="19">RAMB18E1</text>
+<rect x="362" y="259" width="505.00" height="26" rx="0" fill="#15191f" stroke="#737b87"/>
+<rect x="488.25" y="260" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="614.5" y="260" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="740.75" y="260" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="362" y="259" width="88.38" height="26" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="1045" y="279" text-anchor="end" fill="#ffffff" font-weight="700" font-size="21">21 / 120</text>
+<rect x="30" y="315" width="1040.00" height="66" rx="18" fill="#392e40" stroke="none"/>
+<text x="52" y="355.0" text-anchor="start" fill="#ffffff" font-weight="700" font-size="21">DSP slices</text>
+<text x="325" y="355" text-anchor="end" fill="#ffffff" font-weight="400" font-size="19">DSP48E1</text>
+<rect x="362" y="335" width="505.00" height="26" rx="0" fill="#15191f" stroke="#737b87"/>
+<rect x="488.25" y="336" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="614.5" y="336" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="740.75" y="336" width="1.00" height="24" rx="0" fill="#49505b" stroke="none"/>
+<rect x="362" y="335" width="69.44" height="26" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="1045" y="355" text-anchor="end" fill="#ffffff" font-weight="700" font-size="21">11 / 80</text>
+<text x="39" y="426" text-anchor="start" fill="#dce1e9" font-weight="400" font-size="17">The two block RAM rows share physical sites. One 36 Kb site can hold two 18 Kb blocks.</text>
 </svg>
