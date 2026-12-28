@@ -1,0 +1,65 @@
+SBI>
+[    0.000000] Linux version 6.12.123 (builder@host) (clang version 23.1.4, LLD 23.1.4) #1 Mon Dec 28 14:47:39 IST 2026
+[    0.000000] OF: fdt: Ignoring memory range 0x80000000 - 0x80400000
+[    0.000000] Machine model: ZynqOoO-LinuxSoC Moonshot-Lite (XC7Z010-1 + PS7 S_AXI_ACP 512KB PL310 L2)
+[    0.000000] SBI specification v0.2 detected
+[    0.000000] SBI implementation ID=0x5a594e51 Version=0x1
+[    0.000000] SBI TIME extension detected
+[    0.000000] SBI RFENCE extension detected
+[    0.000000] earlycon: sbi0 at I/O port 0x0 (options '')
+[    0.000000] printk: legacy bootconsole [sbi0] enabled
+[    0.000000] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] riscv: base ISA extensions
+[    0.000000] riscv: ELF capabilities
+[    0.000000] Kernel command line: earlycon=sbi console=hvc0 rdinit=/init loglevel=7
+[    0.000000] Dentry cache hash table entries: 16384 (order: 4, 65536 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 31744
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] riscv-intc: 32 local interrupts mapped
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.000000] clocksource: riscv_clocksource: mask: 0xffffffffffffffff max_cycles: 0x939a85c40, max_idle_ns: 440795202120 ns
+[    0.000035] sched_clock: 64 bits at 40MHz, resolution 25ns, wraps every 4398046511100ns
+[    0.003189] Console: colour dummy device 80x25
+[    0.004138] Calibrating delay loop (skipped), value calculated using timer frequency.. 80.00 BogoMIPS (lpj=400000)
+[    0.004999] pid_max: default: 32768 minimum: 301
+[    0.007762] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.008690] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.038796] ASID allocator using 9 bits (512 entries)
+[    0.043463] Memory: 121480K/126976K available (2475K kernel code, 521K rwdata, 401K rodata, 168K init, 221K bss, 5052K reserved, 0K cma-reserved)
+[    0.051066] devtmpfs: initialized
+[    0.066754] futex hash table entries: 256 (order: 0, 3072 bytes, linear)
+[    0.135305] cpu0: Ratio of byte access time to unaligned word access is 3.98, unaligned accesses are fast
+[    0.159337] clocksource: Switched to clocksource riscv_clocksource
+[    0.383157] Unpacking initramfs...
+[    0.387726] workingset: timestamp_bits=30 max_order=15 bucket_order=0
+[    0.629519] printk: legacy console [hvc0] enabled
+[    0.629519] printk: legacy console [hvc0] enabled
+[    0.630361] printk: legacy bootconsole [sbi0] disabled
+[    0.630361] printk: legacy bootconsole [sbi0] disabled
+[    0.785332] clk: Disabling unused clocks
+[    0.800964] Freeing unused kernel image (initmem) memory: 168K
+[    0.801687] Kernel memory protection not selected by kernel config.
+[    0.802359] Run /init as init process
+[STALL@44969802] rob: h=25 empty=0 h0_pc=c00075c8 h0_exc=0 h0_rpl=0 h0_done=0 uw=0 | pc=c009f110 f1_v=1 fq=15 ic_st=0
+  lsu: m1_v=0 hold_v=0 ldp_v=1100 ldp_k=1100 sq_h=8 sq_d=8 sq_c=8 sq_t=8 st_m1=0 st_mshr=0 amo=0
+  dc : rdy=0 idle=0 fl_busy=1 ar_v=0 aw_v=0 w_v=0 | mmu: ptw=0 i_r=0 d_r=0
+  iq : iqa=000000 iqb=00000000 iqm=00000000 iqm_r1=11111111 iqm_r2=11111111 lsu_busy=0
+NullCoreLinux userspace OK
+[    0.816766] reboot: Power down
+
+=== ZynqOoO-LinuxSoC SUMMARY (build/boot.elf) ===
+  entry=0x80000000 exited=1 exit_code=0 sim_cyc=45101387
+  mcycle=45101386 minstret=23266019 IPC=0.5159
+  L1 I$: hits=10156846 misses=940795 (hit=91.52%)
+  L1 D$: hits=7053188 misses=218567 coalesces=12726 writebacks=177748 prefetches=0 (hit=96.99%)
+  Sv32 : ITLB hits=13660604 misses=28737 | DTLB hits=7392113 misses=56289
+  PL310: 512KB 8-way ACP L2 (l2_lat=10, ddr_lat=40) | rd=1007075/1159361 wr=177407/177748 wb=106092 (hit=88.59%) acp_err=0
