@@ -1,0 +1,20 @@
+START /strict
+DHRY cycles=915392 instret=1043464
+START /inline
+DHRY cycles=736319 instret=721667
+START /copy
+DHRY cycles=932228 instret=1283857
+START /compare
+DHRY cycles=898011 instret=1027864
+START /strings
+DHRY cycles=933223 instret=1275453
+START /both
+DHRY cycles=678875 instret=669546
+START /lto
+DHRY cycles=132376 instret=170029
+START /tuned
+DHRY cycles=146314 instret=96027
+DHRY PASS
+[    1.282476] reboot: Power down
+  entry=0x80000000 exited=1 exit_code=0 sim_cyc=63733309
+  PL310: 512KB 8-way ACP L2 (l2_lat=10, ddr_lat=40) | rd=1304681/1544543 wr=255374/255958 wb=156068 (hit=86.65%) acp_err=0

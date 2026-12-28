@@ -72,9 +72,18 @@ Each ran CoreMark for 6,000 iterations with Clang 23.1.4,
 |---|---:|---:|
 | CoreMark iterations/s | 241.974512 | 242.042841 |
 | CoreMark seconds | 24.795999 | 24.789000 |
-| Dhrystone 2.1 DMIPS, inlining disabled | 52.00 | 51.99 |
+| Dhrystone C 2.2 DMIPS, inlining disabled | 52.00 | 51.99 |
 | Directed security checks | 5/5 | 5/5 |
 | SBI shutdown status | 0 | 0 |
+
+The board launcher labels Dhrystone as 2.1. The archived executable
+and its source identify the benchmark as C 2.2.
+
+A separate [Linux simulation study](bench/dhry/README.md) compares eight
+compiler and library configurations. Expanding small copies reduced elapsed
+cycles from 915,392 to 736,319 over 2,000 iterations. With both RV32
+string routines enabled, the same compiler option yielded 678,875 cycles.
+These short runs are excluded from the hardware comparison.
 
 ## Processor comparison
 
