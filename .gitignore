@@ -1,0 +1,17 @@
+build/
+logs/
+tmp/
+obj_dir/
+*.json
+!results/*.json
+*.fasm
+*.frames
+*.bit
+*.vcd
+*.fst
+*.log
+*.o
+*.d
+__pycache__/
+*.pyc
+!results/*.log
