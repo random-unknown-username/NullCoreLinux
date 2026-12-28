@@ -1,0 +1,8 @@
+.section .sbi,"ax"
+.incbin "build/sbi.bin"
+.section .dtb,"a"
+.incbin "build/sim.dtb"
+.section .kernel,"ax"
+.incbin "build/Image"
+.section .initrd,"a"
+.incbin "build/initramfs.cpio"

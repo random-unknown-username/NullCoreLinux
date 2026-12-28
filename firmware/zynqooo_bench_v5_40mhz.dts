@@ -1,0 +1,54 @@
+/dts-v1/;
+
+/ {
+    #address-cells = <1>;
+    #size-cells = <1>;
+    compatible = "zynqooo,linuxsoc-xc7z010";
+    model = "ZynqOoO-LinuxSoC Moonshot-Lite (XC7Z010-1 + PS7 S_AXI_ACP 512KB PL310 L2)";
+
+    chosen {
+        bootargs = "earlycon=sbi console=hvc0 rdinit=/init loglevel=7";
+        linux,initrd-start = <0x81000000>;
+        linux,initrd-end = <0x810a4c00>;
+    };
+
+    cpus {
+        #address-cells = <1>;
+        #size-cells = <0>;
+        timebase-frequency = <40000000>;
+
+        cpu0: cpu@0 {
+            device_type = "cpu";
+            reg = <0>;
+            status = "okay";
+            compatible = "riscv";
+            riscv,isa = "rv32ima_zicsr_zifencei";
+            mmu-type = "riscv,sv32";
+            clock-frequency = <40000000>;
+
+            cpu0_intc: interrupt-controller {
+                #interrupt-cells = <1>;
+                interrupt-controller;
+                compatible = "riscv,cpu-intc";
+            };
+        };
+    };
+
+    memory@80000000 {
+        device_type = "memory";
+        reg = <0x80000000 0x08000000>; /* 128 MiB -> Zynq DDR 0x0100_0000..0x08FF_FFFF via ACP_DDR_REMAP=1 */
+    };
+
+    soc {
+        #address-cells = <1>;
+        #size-cells = <1>;
+        compatible = "simple-bus";
+        ranges;
+
+        clint@2000000 {
+            compatible = "riscv,clint0", "sifive,clint0";
+            reg = <0x02000000 0x00010000>;
+            interrupts-extended = <&cpu0_intc 3>, <&cpu0_intc 7>;
+        };
+    };
+};

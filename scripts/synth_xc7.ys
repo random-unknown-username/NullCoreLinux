@@ -1,0 +1,11 @@
+read_verilog -sv -DSYNTHESIS rtl/core/*.v rtl/soc/*.v rtl/board/*.v
+chparam -set CORE_MHZ 50 hlt_zynq_zero_linuxsoc_top
+hierarchy -top hlt_zynq_zero_linuxsoc_top
+setattr -mod -unset keep_hierarchy
+setattr -unset keep_hierarchy
+synth_xilinx -family xc7 -top hlt_zynq_zero_linuxsoc_top -flatten -nowidelut -abc9
+opt_lut_ins -tech xilinx
+opt_clean
+check -assert
+stat -tech xilinx
+write_json build/netlist.json
