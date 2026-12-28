@@ -77,3 +77,7 @@ build/initramfs.cpio: sim/tests/init.S Makefile
 	mkdir -p build/root
 	$(CLANG) --target=riscv32-unknown-elf -march=rv32ima -mabi=ilp32 -nostdlib -fuse-ld=lld -Wl,-s $< -o build/root/init
 	cd build/root && echo init | cpio --quiet -o -H newc --owner=0:0 > ../initramfs.cpio
+
+.PHONY: coremark
+coremark:
+	SYSROOT="$(SYSROOT)" bench/coremark/build.sh

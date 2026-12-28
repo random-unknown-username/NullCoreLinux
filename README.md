@@ -65,7 +65,7 @@ processing system. The board runs used a separate BusyBox benchmark image.
 ## What ran on the board
 
 Both boots used Linux 6.12.123, BusyBox 1.36.1 and a 40 MHz core clock.
-Each ran CoreMark for 6,000 iterations with Clang 23.1.4,
+Each ran [CoreMark](bench/coremark/README.md) for 6,000 iterations with Clang 23.1.4,
 `-O3 -march=rv32ima_zba_zbb_zbs_zicond` and heap allocation.
 
 | Live FPGA result | [Run 1](results/linux-40mhz-run1.log) | [Run 2](results/linux-40mhz-run2.log) |
