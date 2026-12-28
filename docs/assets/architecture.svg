@@ -1,72 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1180" width="1200" height="1180" role="img" aria-labelledby="title desc">
-<title id="title">NullCoreLinux</title><desc id="desc">Linux runs on one RISC-V hart. The Zynq memory controller connects it to DDR3.</desc><defs>
-<marker id="arr1959BD" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#1959BD"/></marker>
-<marker id="arr08766D" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08766D"/></marker>
-<marker id="arrA9520F" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#A9520F"/></marker>
-<marker id="arr465970" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#465970"/></marker>
-<marker id="arr152439" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#152439"/></marker>
-</defs>
-<rect x="0" y="0" width="1200" height="1180" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
-<text x="49" y="71" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="49" font-weight="700" text-anchor="start">NullCoreLinux</text>
-<text x="1150" y="67" fill="#08766D" font-family="Liberation Mono, monospace" font-size="20" font-weight="700" text-anchor="end">MOONSHOT-LITE v5e  /  RV32</text>
-<text x="51" y="116" fill="#465970" font-family="Liberation Sans, Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start">Linux runs on one RISC-V hart. The Zynq memory controller connects it to DDR3.</text>
-<rect x="50" y="145" width="1100" height="2" rx="0" fill="#C6D0DB" stroke="none" stroke-width="1.5"/>
-<text x="104" y="195" fill="#1959BD" font-family="Liberation Mono, monospace" font-size="20" font-weight="700" text-anchor="start">01   FPGA CORE</text>
-<text x="700" y="195" fill="#08766D" font-family="Liberation Mono, monospace" font-size="20" font-weight="700" text-anchor="start">02   ADDRESS TRANSLATION</text>
-<rect x="104" y="226" width="396" height="94" rx="7" fill="#EDF4FF" stroke="#1959BD" stroke-width="1.5"/>
-<text x="302.0" y="267.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Fetch instructions</text>
-<text x="302.0" y="297.0" fill="#1959BD" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Branch predictor + 8 KiB I-cache</text>
-<rect x="104" y="393" width="396" height="94" rx="7" fill="#EDF4FF" stroke="#1959BD" stroke-width="1.5"/>
-<text x="302.0" y="434.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Decode and rename</text>
-<text x="302.0" y="464.0" fill="#1959BD" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Two instructions per cycle</text>
-<path d="M302.0 320 L302.0 392" fill="none" stroke="#1959BD" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr1959BD)"/>
-<rect x="104" y="560" width="396" height="94" rx="7" fill="#EDF4FF" stroke="#1959BD" stroke-width="1.5"/>
-<text x="302.0" y="601.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Issue ready work</text>
-<text x="302.0" y="631.0" fill="#1959BD" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Two ALUs and a load/store unit</text>
-<path d="M302.0 487 L302.0 559" fill="none" stroke="#1959BD" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr1959BD)"/>
-<rect x="104" y="727" width="396" height="94" rx="7" fill="#EDF4FF" stroke="#1959BD" stroke-width="1.5"/>
-<text x="302.0" y="768.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Complete and write back</text>
-<text x="302.0" y="798.0" fill="#1959BD" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">16 KiB D-cache · 2 miss slots</text>
-<path d="M302.0 654 L302.0 726" fill="none" stroke="#1959BD" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr1959BD)"/>
-<rect x="104" y="894" width="396" height="94" rx="7" fill="#EDF4FF" stroke="#1959BD" stroke-width="1.5"/>
-<text x="302.0" y="935.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Commit in order</text>
-<text x="302.0" y="965.0" fill="#1959BD" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">32-entry reorder buffer</text>
-<path d="M302.0 821 L302.0 893" fill="none" stroke="#1959BD" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr1959BD)"/>
-<path d="M104 941 L55 941 L55 273 L103 273" fill="none" stroke="#A9520F" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arrA9520F)"/>
-<g transform="translate(43 607.0) rotate(-90)">
-<text x="0" y="0" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#A9520F">Restart after a trap or misprediction</text></g>
-<rect x="700" y="226" width="450" height="94" rx="7" fill="#E8F6F2" stroke="#08766D" stroke-width="1.5"/>
-<text x="925.0" y="267.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Sv32 instruction TLB</text>
-<text x="925.0" y="297.0" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Translate the program counter</text>
-<path d="M500 273 L700 273" fill="none" stroke="#08766D" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr08766D)"/>
-<text x="600.0" y="259" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Fetch address</text>
-<rect x="700" y="393" width="450" height="94" rx="7" fill="#F0F3F7" stroke="#465970" stroke-width="1.5"/>
-<text x="925.0" y="434.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Page-table walker</text>
-<text x="925.0" y="464.0" fill="#465970" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Resolve a missing translation</text>
-<path d="M925 320 L925 392" fill="none" stroke="#08766D" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr08766D)"/>
-<text x="996" y="364" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Miss</text>
-<rect x="700" y="560" width="450" height="94" rx="7" fill="#E8F6F2" stroke="#08766D" stroke-width="1.5"/>
-<text x="925.0" y="601.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">Sv32 data TLB</text>
-<text x="925.0" y="631.0" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Translate a load or store</text>
-<path d="M925 560 L925 488" fill="none" stroke="#08766D" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr08766D)"/>
-<text x="996" y="531" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Miss</text>
-<path d="M500 607 L700 607" fill="none" stroke="#08766D" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr08766D)"/>
-<text x="600.0" y="593" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Data address</text>
-<text x="700" y="701" fill="#08766D" font-family="Liberation Mono, monospace" font-size="20" font-weight="700" text-anchor="start">03   MEMORY ON A CACHE MISS</text>
-<rect x="700" y="727" width="450" height="94" rx="7" fill="#E8F6F2" stroke="#08766D" stroke-width="1.5"/>
-<text x="925.0" y="768.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">AXI arbiter → PS7 ACP</text>
-<text x="925.0" y="798.0" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Instruction and data requests</text>
-<path d="M500 774 L700 774" fill="none" stroke="#08766D" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr08766D)"/>
-<text x="600.0" y="760" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">D-cache miss</text>
-<path d="M500 298 L678 298 L678 597" fill="none" stroke="#465970" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7"/>
-<path d="M678 617 L678 748 L699 748" fill="none" stroke="#465970" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 7" marker-end="url(#arr465970)"/>
-<g transform="translate(667 447) rotate(-90)"><text text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="21" fill="#465970">I-cache miss</text></g>
-<rect x="700" y="894" width="450" height="94" rx="7" fill="#E8F6F2" stroke="#08766D" stroke-width="1.5"/>
-<text x="925.0" y="935.0" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle">512 KiB PL310 L2 → DDR3</text>
-<text x="925.0" y="965.0" fill="#08766D" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle">Only L2 misses need external reads</text>
-<path d="M925 821 L925 893" fill="none" stroke="#08766D" stroke-width="3" stroke-linejoin="round" marker-end="url(#arr08766D)"/>
-<rect x="50" y="1014" width="1100" height="2" rx="0" fill="#C6D0DB" stroke="none" stroke-width="1.5"/>
-<text x="50" y="1063" fill="#152439" font-family="Liberation Sans, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">The CPU and both L1 caches live in programmable logic.</text>
-<text x="50" y="1102" fill="#465970" font-family="Liberation Sans, Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start">The accelerator coherency port (ACP) lets them use the processing system’s L2 cache.</text>
-<text x="50" y="1150" fill="#465970" font-family="Liberation Mono, monospace" font-size="18" font-weight="400" text-anchor="start">zynqooo_linuxsoc_top.v   /   mmu_sv32.v   /   l1_cache_mshr.v   /   axi4_arb_2to1.v</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1200" viewBox="0 0 1100 1200" role="img" aria-labelledby="title desc">
+<title id="title">NullCoreLinux v5e microarchitecture</title>
+<desc id="desc">One RV32IMA hart fetches four words and decodes up to two instructions per cycle. Three queues issue integer and memory operations. A reorder buffer retires in order. Both caches use the Zynq accelerator coherency port.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8 2 4Z" fill="#fafafa"/></marker></defs>
+<style>text{font-family:"Liberation Sans",Arial,sans-serif;fill:#fff} .wire{fill:none;stroke:#f4f5f7;stroke-width:1.45;stroke-linejoin:round;marker-end:url(#arrow)}</style>
+<rect x="0" y="0" width="1100" height="1200" rx="0" fill="#131416" stroke="none"/>
+<rect x="10" y="10" width="1080" height="1046" rx="18" fill="#1b1c1f" stroke="#a5a7aa"/>
+<text x="35" y="47" text-anchor="start" font-size="28" font-weight="700">NullCoreLinux</text>
+<text x="1064" y="45" text-anchor="end" font-size="19" font-weight="400">RV32IMA    /    Single hart    /    XC7Z010-1</text>
+<!-- Frontend -->
+<rect x="30" y="65" width="1022" height="242" rx="24" fill="#203121" stroke="none"/>
+<text x="51" y="96" text-anchor="start" font-size="23" font-weight="700">Frontend</text>
+<rect x="52" y="115" width="233" height="78" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="168.5" y="151.0" text-anchor="middle" font-size="19" font-weight="400">Instruction cache</text>
+<text x="168.5" y="172.0" text-anchor="middle" font-size="16" font-weight="400">8 KiB · 2 ways · VIPT</text>
+<rect x="52" y="216" width="233" height="63" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="168.5" y="244.5" text-anchor="middle" font-size="19" font-weight="400">Instruction TLB</text>
+<text x="168.5" y="265.5" text-anchor="middle" font-size="16" font-weight="400">Sv32 · 2 ways</text>
+<rect x="352" y="115" width="264" height="67" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="484.0" y="145.5" text-anchor="middle" font-size="19" font-weight="400">Instruction fetch</text>
+<text x="484.0" y="166.5" text-anchor="middle" font-size="16" font-weight="400">F0 → F1 · 128-bit read</text>
+<rect x="352" y="208" width="264" height="42" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="484.0" y="235.0" text-anchor="middle" font-size="19" font-weight="400">Fetch queue · 16 entries</text>
+<rect x="352" y="271" width="264" height="48" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="484.0" y="301.0" text-anchor="middle" font-size="19" font-weight="400">2-wide decoder</text>
+<path class="wire" d="M285 149H352" marker-start="url(#arrow)"/>
+<path class="wire" d="M168 216V193" marker-start="url(#arrow)"/>
+<path class="wire" d="M484 182V208"/>
+<path class="wire" d="M484 250V271"/>
+<rect x="676" y="103" width="354" height="182" rx="0" fill="#38240f" stroke="#ae7729"/>
+<text x="853" y="130" text-anchor="middle" font-size="20" font-weight="700">Branch predictor</text>
+<rect x="689" y="143" width="160" height="36" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="769.0" y="167.0" text-anchor="middle" font-size="17" font-weight="400">µBTB · 128</text>
+<rect x="857" y="143" width="160" height="36" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="937.0" y="167.0" text-anchor="middle" font-size="17" font-weight="400">RAS · 16</text>
+<rect x="689" y="188" width="160" height="36" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="769.0" y="212.0" text-anchor="middle" font-size="17" font-weight="400">Gshare</text>
+<rect x="857" y="188" width="160" height="36" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="937.0" y="212.0" text-anchor="middle" font-size="17" font-weight="400">Bimodal</text>
+<rect x="689" y="233" width="160" height="36" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="769.0" y="257.0" text-anchor="middle" font-size="17" font-weight="400">TAGE · 4 tables</text>
+<rect x="857" y="233" width="160" height="36" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="937.0" y="257.0" text-anchor="middle" font-size="17" font-weight="400">ITTAGE · 2 tables</text>
+<path class="wire" d="M676 149H616" marker-start="url(#arrow)"/>
+<!-- Rename & dispatch -->
+<rect x="30" y="334" width="707" height="193" rx="24" fill="#392e40" stroke="none"/>
+<text x="51" y="365" text-anchor="start" font-size="23" font-weight="700">Rename &amp; dispatch</text>
+<rect x="52" y="385" width="237" height="62" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="170.5" y="413.0" text-anchor="middle" font-size="19" font-weight="400">Register alias table</text>
+<text x="170.5" y="434.0" text-anchor="middle" font-size="16" font-weight="400">32 × 6 bits · RAM32M</text>
+<rect x="303" y="385" width="188" height="62" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="397.0" y="413.0" text-anchor="middle" font-size="19" font-weight="400">Free list</text>
+<text x="397.0" y="434.0" text-anchor="middle" font-size="16" font-weight="400">64 physical tags</text>
+<rect x="505" y="385" width="210" height="62" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="610.0" y="413.0" text-anchor="middle" font-size="19" font-weight="400">Scoreboard</text>
+<text x="610.0" y="434.0" text-anchor="middle" font-size="16" font-weight="400">Operand readiness</text>
+<path class="wire" d="M484 319V374H170V385"/>
+<path class="wire" d="M396 374V385"/>
+<path class="wire" d="M484 374H610V385"/>
+<rect x="52" y="473" width="663" height="36" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="383.5" y="497.0" text-anchor="middle" font-size="19" font-weight="400">Dispatch to issue queues</text>
+<path class="wire" d="M170 447V473"/>
+<path class="wire" d="M396 447V473"/>
+<path class="wire" d="M610 447V473"/>
+<!-- Retirement -->
+<rect x="750" y="334" width="302" height="193" rx="24" fill="#402c30" stroke="none"/>
+<text x="771" y="365" text-anchor="start" font-size="23" font-weight="700">Retirement</text>
+<rect x="772" y="385" width="258" height="62" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="901.0" y="413.0" text-anchor="middle" font-size="19" font-weight="400">Reorder buffer</text>
+<text x="901.0" y="434.0" text-anchor="middle" font-size="16" font-weight="400">32 entries · in order</text>
+<rect x="772" y="473" width="258" height="36" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="901.0" y="497.0" text-anchor="middle" font-size="17" font-weight="400">Up to 2 commits / cycle</text>
+<path class="wire" d="M715 491H743V417H772"/>
+<path class="wire" d="M901 447V473"/>
+<path class="wire" d="M1030 416H1069V82H484V115"/>
+<text x="770" y="97" text-anchor="middle" font-size="15" font-weight="400">Redirect on trap or misprediction</text>
+<!-- Integer execution -->
+<rect x="30" y="549" width="655" height="312" rx="24" fill="#1d2a3e" stroke="none"/>
+<text x="257" y="580" text-anchor="start" font-size="23" font-weight="700">Integer execution</text>
+<!-- Load / store -->
+<rect x="698" y="549" width="354" height="312" rx="24" fill="#412c22" stroke="none"/>
+<text x="719" y="580" text-anchor="start" font-size="23" font-weight="700">Load / store</text>
+<rect x="52" y="600" width="294" height="40" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="199.0" y="626.0" text-anchor="middle" font-size="19" font-weight="400">IQ A · 6 entries</text>
+<rect x="365" y="600" width="298" height="40" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="514.0" y="626.0" text-anchor="middle" font-size="19" font-weight="400">IQ B · 8 entries</text>
+<rect x="720" y="600" width="310" height="40" rx="0" fill="#704e68" stroke="#c4c9d1"/>
+<text x="875.0" y="626.0" text-anchor="middle" font-size="19" font-weight="400">IQ M · 8 entries</text>
+<path class="wire" d="M199 509V600"/>
+<path class="wire" d="M514 509V600"/>
+<path class="wire" d="M679 509V538H875V600"/>
+<rect x="52" y="662" width="978" height="56" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="541.0" y="687.0" text-anchor="middle" font-size="19" font-weight="400">Physical register file   ·   64 × 32 bits   ·   6 reads / 3 writes</text>
+<text x="541.0" y="708.0" text-anchor="middle" font-size="16" font-weight="400">12 × RAMB18E1   ·   double-pumped at 2× core clock</text>
+<path class="wire" d="M199 640V662"/>
+<path class="wire" d="M199 718V740"/>
+<path class="wire" d="M514 640V662"/>
+<path class="wire" d="M514 718V740"/>
+<path class="wire" d="M875 640V662"/>
+<path class="wire" d="M875 718V740"/>
+<rect x="52" y="740" width="294" height="46" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="199.0" y="769.0" text-anchor="middle" font-size="19" font-weight="400">P0   ·   DSP48E1 ALU</text>
+<rect x="365" y="740" width="298" height="46" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="514.0" y="769.0" text-anchor="middle" font-size="19" font-weight="400">P1   ·   DSP ALU + branch</text>
+<rect x="720" y="740" width="310" height="46" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="875.0" y="769.0" text-anchor="middle" font-size="19" font-weight="400">P2   ·   Address generation</text>
+<rect x="52" y="797" width="141" height="40" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="122.5" y="823.0" text-anchor="middle" font-size="17" font-weight="400">Shift</text>
+<rect x="205" y="797" width="141" height="40" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="275.5" y="823.0" text-anchor="middle" font-size="17" font-weight="400">Bit operations</text>
+<rect x="365" y="797" width="143" height="40" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="436.5" y="823.0" text-anchor="middle" font-size="17" font-weight="400">Multiply</text>
+<rect x="520" y="797" width="143" height="40" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="591.5" y="823.0" text-anchor="middle" font-size="17" font-weight="400">Radix-4 divide</text>
+<rect x="720" y="797" width="150" height="40" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="795.0" y="823.0" text-anchor="middle" font-size="17" font-weight="400">Store queue · 8</text>
+<rect x="880" y="797" width="150" height="40" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="955.0" y="823.0" text-anchor="middle" font-size="17" font-weight="400">Forwarding</text>
+<path class="wire" d="M52 765H43V691H52"/>
+<path class="wire" d="M663 765H675V718"/>
+<path class="wire" d="M1030 762H1040V714H1030"/>
+<path class="wire" d="M1030 676H1069V441H1030"/>
+<!-- Memory system -->
+<rect x="30" y="876" width="1022" height="161" rx="24" fill="#312809" stroke="none"/>
+<text x="51" y="907" text-anchor="start" font-size="23" font-weight="700">Memory system</text>
+<rect x="52" y="925" width="226" height="84" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="165.0" y="964.0" text-anchor="middle" font-size="19" font-weight="400">AXI arbiter</text>
+<text x="165.0" y="985.0" text-anchor="middle" font-size="16" font-weight="400">I-cache + D-cache</text>
+<rect x="319" y="925" width="193" height="84" rx="0" fill="#405f91" stroke="#c4c9d1"/>
+<text x="415.5" y="964.0" text-anchor="middle" font-size="19" font-weight="400">Sv32 walker</text>
+<text x="415.5" y="985.0" text-anchor="middle" font-size="16" font-weight="400">2-level page tables</text>
+<rect x="540" y="925" width="152" height="84" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="616.0" y="964.0" text-anchor="middle" font-size="19" font-weight="400">Data TLB</text>
+<text x="616.0" y="985.0" text-anchor="middle" font-size="16" font-weight="400">2 ways</text>
+<rect x="720" y="925" width="310" height="84" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="875.0" y="964.0" text-anchor="middle" font-size="19" font-weight="400">Data cache</text>
+<text x="875.0" y="985.0" text-anchor="middle" font-size="16" font-weight="400">16 KiB · 4 ways · 2 MSHRs</text>
+<path class="wire" d="M795 837V925"/>
+<path class="wire" d="M955 837V925" marker-start="url(#arrow)"/>
+<path class="wire" d="M720 962H692" marker-start="url(#arrow)"/>
+<path class="wire" d="M540 962H512" marker-start="url(#arrow)"/>
+<path class="wire" d="M52 151H20V964H52" marker-start="url(#arrow)"/>
+<path class="wire" d="M720 982H707V1023H215V1009" marker-start="url(#arrow)"/>
+<path class="wire" d="M52 247H32V867H416V925"/>
+<path class="wire" d="M416 1009V1016H701V995H720"/>
+<rect x="30" y="1078" width="1040" height="109" rx="19" fill="#202b3d" stroke="#a5a7aa"/>
+<text x="335" y="1108" text-anchor="start" font-size="22" font-weight="700">Zynq processing system</text>
+<rect x="52" y="1124" width="226" height="43" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="165.0" y="1151.5" text-anchor="middle" font-size="19" font-weight="400">64-bit AXI3 ACP</text>
+<rect x="335" y="1124" width="405" height="43" rx="0" fill="#814307" stroke="#c4c9d1"/>
+<text x="537.5" y="1151.5" text-anchor="middle" font-size="19" font-weight="400">Shared PL310 L2   ·   512 KiB   ·   8 ways</text>
+<rect x="797" y="1124" width="251" height="43" rx="0" fill="#1d2a40" stroke="#c4c9d1"/>
+<text x="922.5" y="1151.5" text-anchor="middle" font-size="19" font-weight="400">DDR3 controller</text>
+<path class="wire" d="M278 1146H335" marker-start="url(#arrow)"/>
+<path class="wire" d="M740 1146H797" marker-start="url(#arrow)"/>
+<path class="wire" d="M115 1009V1124" marker-start="url(#arrow)"/>
 </svg>
