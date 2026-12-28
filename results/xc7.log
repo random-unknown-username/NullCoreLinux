@@ -1,0 +1,13 @@
+Estimated number of LCs: 14472
+Info: SLICE_FFX: 6478/35200 18%
+Info: RAMB18E1: 21/ 120 17%
+Info: RAMB36E1: 13/ 60 21%
+Info: DSP48E1: 11/ 80 13%
+Info: Routing complete.
+Info: Max frequency for clock 'b_drck': 659.20 MHz (PASS at 75.00 MHz)
+Warning: Max frequency for clock 'clk_core': 43.10 MHz (FAIL at 75.00 MHz)
+Info: Max frequency for clock 'clk_2x': 623.44 MHz (PASS at 75.00 MHz)
+Info: Max delay posedge b_drck -> posedge clk_core: 1.15 ns
+Info: Max delay posedge clk_2x -> posedge clk_core: 1.40 ns
+Info: Max delay posedge clk_core -> posedge b_drck : 1.32 ns
+Info: Max delay posedge clk_core -> posedge clk_2x : 3.82 ns

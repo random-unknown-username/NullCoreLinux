@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 418" width="1200" height="418" role="img" font-family="DejaVu Sans Mono, monospace"><title>XC7Z010-1 / mapped resources — v5e  ·  nextpnr-xilinx</title>
+<rect x="0" y="0" width="1200.00" height="418" rx="0" fill="#FAFAFA"/>
+<rect x="40" y="31" width="6.00" height="32" rx="0" fill="#2563EB"/>
+<text x="62" y="56" font-size="26" fill="#18181B" font-weight="700" text-anchor="start">XC7Z010-1 / mapped resources</text>
+<text x="1160" y="53" font-size="16" fill="#0F766E" font-weight="700" text-anchor="end">v5e  ·  nextpnr-xilinx</text>
+<rect x="40" y="83" width="1120.00" height="1" rx="0" fill="#CBD5E1"/>
+<text x="40" y="130" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">Flip-flops</text>
+<rect x="322" y="114" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
+<rect x="322" y="114" width="105.45" height="20" rx="3" fill="#2563EB"/>
+<text x="1160" y="130" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">6,478 / 35,200</text>
+<text x="40" y="190" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">36 Kb block RAM</text>
+<rect x="322" y="174" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
+<rect x="322" y="174" width="124.15" height="20" rx="3" fill="#0F766E"/>
+<text x="1160" y="190" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">13 / 60</text>
+<text x="40" y="250" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">18 Kb block RAM</text>
+<rect x="322" y="234" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
+<rect x="322" y="234" width="100.28" height="20" rx="3" fill="#0F766E"/>
+<text x="1160" y="250" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">21 / 120</text>
+<text x="40" y="310" font-size="18" fill="#18181B" font-weight="400" text-anchor="start">DSP slices</text>
+<rect x="322" y="294" width="573.00" height="20" rx="3" fill="#E2E8F0"/>
+<rect x="322" y="294" width="78.79" height="20" rx="3" fill="#475569"/>
+<text x="1160" y="310" font-size="18" fill="#18181B" font-weight="700" text-anchor="end">11 / 80</text>
+<text x="40" y="392" font-size="15" fill="#475569" font-weight="400" text-anchor="start">The two RAM rows share capacity. Two 18 Kb blocks use one 36 Kb site. See results/xc7.log for timing.</text>
+</svg>

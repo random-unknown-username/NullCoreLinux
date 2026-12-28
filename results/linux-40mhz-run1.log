@@ -1,0 +1,141 @@
+[JTAG] MAGIC=0xac700032 CHECK=0xac70cafe
+SBI>
+[    0.000000] Linux version 6.12.123 (builder@host) (clang version 23.1.4, LLD 23.1.4) #1 Sun Dec 27 23:11:36 IST 2026
+[    0.000000] OF: fdt: Ignoring memory range 0x80000000 - 0x80400000
+[    0.000000] Machine model: ZynqOoO-LinuxSoC Moonshot-Lite (XC7Z010-1 + PS7 S_AXI_ACP 512KB PL310 L2)
+[    0.000000] SBI specification v0.2 detected
+[    0.000000] SBI implementation ID=0x5a594e51 Version=0x1
+[    0.000000] SBI TIME extension detected
+[    0.000000] SBI RFENCE extension detected
+[    0.000000] earlycon: sbi0 at I/O port 0x0 (options '')
+[    0.000000] printk: legacy bootconsole [sbi0] enabled
+[    0.000000] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080400000-0x0000000087ffffff]
+[    0.000000] riscv: base ISA extensions
+[    0.000000] riscv: ELF capabilities
+[    0.000000] Kernel command line: earlycon=sbi console=hvc0 rdinit=/init loglevel=7
+[    0.000000] Dentry cache hash table entries: 16384 (order: 4, 65536 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 31744
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] riscv-intc: 32 local interrupts mapped
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.000000] clocksource: riscv_clocksource: mask: 0xffffffffffffffff max_cycles: 0x939a85c40, max_idle_ns: 440795202120 ns
+[    0.000021] sched_clock: 64 bits at 40MHz, resolution 25ns, wraps every 4398046511100ns
+[    0.002381] Console: colour dummy device 80x25
+[    0.003155] Calibrating delay loop (skipped), value calculated using timer frequency.. 80.00 BogoMIPS (lpj=400000)
+[    0.003923] pid_max: default: 32768 minimum: 301
+[    0.006218] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.007004] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.030340] ASID allocator using 9 bits (512 entries)
+[    0.034137] Memory: 120824K/126976K available (2475K kernel code, 521K rwdata, 401K rodata, 168K init, 221K bss, 5708K reserved, 0K cma-reserved)
+[    0.040170] devtmpfs: initialized
+[    0.053500] futex hash table entries: 256 (order: 0, 3072 bytes, linear)
+[    0.114182] cpu0: Ratio of byte access time to unaligned word access is 3.98, unaligned accesses are fast
+[    0.133493] clocksource: Switched to clocksource riscv_clocksource
+[    0.327066] Unpacking initramfs...
+[    0.334579] workingset: timestamp_bits=30 max_order=15 bucket_order=0
+[    0.686649] Freeing initrd memory: 656K
+[    0.708479] printk: legacy console [hvc0] enabled
+[    0.708479] printk: legacy console [hvc0] enabled
+[    0.709224] printk: legacy bootconsole [sbi0] disabled
+[    0.709224] printk: legacy bootconsole [sbi0] disabled
+[    0.847606] clk: Disabling unused clocks
+[    0.857689] Freeing unused kernel image (initmem) memory: 168K
+[    0.858269] Kernel memory protection not selected by kernel config.
+[    0.858844] Run /init as init process
+
+========================================================================
+  ZynqOoO-LinuxSoC Moonshot-Lite — LIVE LINUX 6.12.123 + BUSYBOX 1.36.1
+========================================================================
+Linux (none) 6.12.123 #1 Sun Dec 27 23:11:36 IST 2026 riscv32
+processor	: 0
+hart		: 0
+isa		: rv32
+mmu		: sv32
+mvendorid	: 0x0
+marchid		: 0x0
+mimpid		: 0x0
+hart isa	: rv32
+
+              total        used        free      shared  buff/cache   available
+Mem:         122092        2236      119120         668         736      117068
+Swap:             0           0           0
+
+--- [0/4] Running /bin/sec_test (Zkt + Spectre-v1 Fence + Zicfiss + Zicfilp) ---
+=== ZynqOoO-LinuxSoC v5 Hardware Security Verification (Live Linux U-Mode) ===
+[1/5] Zkt Constant-Time Div : OFF(big=46 sml=22 div0=17, delta=24) | ON(big=46 sml=46 div0=46 ovf=46, delta=0) -> PASS
+[2/5] Speculative L1D Allocation Isolation (CSR 0x800[1]):
+      Fence OFF : observed="ZYNQ5" (5/5 chars), avg_tgt=16 cyc vs avg_other=33 cyc
+      Fence ON  : observed="?????" (0/5 chars), avg_tgt=33 cyc vs avg_other=33 cyc
+      Result    : OFF=5/5 leaked -> ON=0/5 leaked -> PASS
+[3/5] Zicfiss Hardware Shadow Stack : valid=1 trap=1 blocked=1 status=1 bad=0x000123b8 exp=0x00012ba4 -> PASS
+[4/5] Zicfilp Hardware Landing Pad  : valid=1 trap=1 status=2 bad=0x000123d4 -> PASS
+[5/5] Live Silicon Overhead (OFF=147154 cyc): Zkt=+0.0% | SpecFence=+0.0% | Zicfiss=+0.0% | ALL(0x7)=+0.0% | crc=0xe825d3b5 -> PASS
+=== SEC_TEST SUMMARY: 5/5 PASS (ALL_PASS) ===
+
+--- [1/4] Running /bin/zynq_bench (L1/PL310-L2/DDR3 + Crypto/AI/OS) ---
+========================================================================
+  ZYNQ_BENCH — Offline Linux Benchmark Suite (FULL mode)
+  Host: Linux 6.12.123 riscv32 ((none))
+========================================================================
+
+=== [1] CACHE & MEMORY SWEEP (L1D -> 512KB PL310 L2 -> DDR3) ===
+  Size    4 KiB | Chase:   76.6 ns/hop ( 3.0 cyc) | SeqRead:   124.9 MB/s
+  Size   16 KiB | Chase:   79.7 ns/hop ( 3.1 cyc) | SeqRead:   118.8 MB/s
+  Size   64 KiB | Chase:  564.4 ns/hop (22.5 cyc) | SeqRead:    22.2 MB/s
+  Size  256 KiB | Chase:  568.1 ns/hop (22.7 cyc) | SeqRead:    22.2 MB/s
+  Size 1024 KiB | Chase:  850.2 ns/hop (34.0 cyc) | SeqRead:    22.2 MB/s
+  Size 4096 KiB | Chase:  849.5 ns/hop (33.9 cyc) | SeqRead:    22.2 MB/s
+
+=== [2..6] COMPUTE & CRYPTO WORKLOADS ===
+[2] ChaCha20 (RFC8439):     4.90 MB/s | chk=0x08ed3782 | IPC=1.934 (cyc=8543688)
+[3] SHA-256 (FIPS180):      1.28 MB/s | h0=0xd604e2aa | IPC=1.770 (cyc=16301370)
+[4] ML-KEM NTT (Kyber):     5.46 kNTT/s | chk=0xde563180 | IPC=1.652 (cyc=29992136)
+[5] BitNet 1.58b GEMV:      6.67 MMAC/s | chk=0xffff07a0 | IPC=1.032 (cyc=100595336)
+[6] Branchy QSort (16K):    0.19 Mkeys/s | sorted=1 | IPC=0.761 (cyc=218372685)
+
+=== [7] REAL LINUX OS / SV32 MMU BENCHMARKS ===
+  getpid() syscall:      11180 ns/call (100000 calls)
+  pipe() 1B roundtrip:   102670 ns/rt   (20000 trips)
+  mmap+fault+munmap 1MB: 257135 ns/page (256 Sv32 4KB faults)
+  fork()+exit()+waitpid:  6455 us/proc (100 forks)
+========================================================================
+  ZYNQ_BENCH COMPLETE (ALL CHECKS PASSED)
+========================================================================
+
+--- [2/4] Running /bin/coremark (EEMBC CoreMark >= 10s POSIX) ---
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 24796
+Total time (secs): 24.795999
+Iterations/Sec   : 241.974512
+Iterations       : 6000
+Compiler version : Clang 23.1.4
+Compiler flags   : -O3 -march=rv32ima_zba_zbb_zbs_zicond
+Memory location  : Please put data memory location here
+			(e.g. code in flash, data on heap etc)
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0xa14c
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 241.974512 / Clang 23.1.4 -O3 -march=rv32ima_zba_zbb_zbs_zicond / Heap
+
+--- [3/4] Running /bin/dhrystone (Strict -fno-inline Dhrystone 2.1) ---
+Runs: 1000000 | Time: 10.9445 s | Dhrystones/sec: 91369.7 | DMIPS: 52.00
+
+========================================================================
+  ALL LINUX BENCHMARKS COMPLETE! Shutting down via SBI SRST...
+========================================================================
+[   55.065028] reboot: Power down
+
+[DONE] t=55.34s exit=1 pass=1 exit_code=0x00000000 pc=0x00000000 mcyc=2,213,400,163 mins=2,573,952,067 ipc=1.1629 acp_ar=13,605,015 acp_aw=1,526,512 axi=0x0000f004
