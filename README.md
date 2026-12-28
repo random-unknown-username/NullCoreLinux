@@ -76,6 +76,54 @@ Each ran CoreMark for 6,000 iterations with Clang 23.1.4,
 | Directed security checks | 5/5 | 5/5 |
 | SBI shutdown status | 0 | 0 |
 
+## Processor comparison
+
+### Linux on the same Zynq chip
+
+| Processor | MHz | CoreMark | CM/MHz | DMIPS/MHz |
+|:--|--:|--:|--:|--:|
+| **NullCoreLinux v5e** | 40.00 | 242.01 | **6.050** | 1.300 |
+| Cortex-A9 · one core | 666.67 | 2,367.24 | 3.551 | **1.525** |
+
+NullCoreLinux delivered **1.70× the CoreMark per MHz** of the Cortex-A9.
+At its higher clock, the A9 completed **9.78× as many iterations per second**
+and also led on Dhrystone per MHz.
+
+The FPGA row averages both runs above. The [Cortex-A9 log excerpt](results/cortex-a9.log)
+covers a single-threaded Linux 5.10 run with GCC 11.2.1 `-O3` for CoreMark.
+The A9 clock is the nominal board frequency. Each normalized score divides
+throughput by MHz before rounding. Compiler, ISA and kernel differences affect
+the comparison.
+
+### Published FPGA results
+
+| FPGA processor | Configuration | CM/MHz | DMIPS/MHz |
+|:--|:--|--:|--:|
+| [VexiiRiscv](https://github.com/SpinalHDL/VexiiRiscv/blob/f80fcdcd4454a211ceedc1401bbe095054963342/README.md#L6) | Published maxima | 5.24 | 2.50 |
+| [NaxRiscv](https://github.com/SpinalHDL/NaxRiscv/blob/10fafe7ac1a385c043e3c5849864ea46bf482b6a/README.md#L14) | High performance | 5.02 | 2.93 |
+| [VexRiscv](https://github.com/SpinalHDL/VexRiscv/blob/0d92354b51655f6487b4b28a352fd9333d91ca7d/README.md#L147) | Linux balanced | 2.27 | 1.21 |
+
+These figures come from the linked project READMEs. The configurations,
+compiler options, memory systems and benchmark environments differ.
+A Linux-capable configuration label does not establish that the benchmark
+ran under Linux. The VexiiRiscv row gives the project’s reported maxima.
+
+### Linux workloads beyond CoreMark
+
+| Workload | Throughput unit | NullCoreLinux | Cortex-A9 | FPGA / A9 per MHz |
+|:--|:--|--:|--:|--:|
+| ChaCha20 | MB/s | 4.90 | 50.63 | 1.613× |
+| SHA-256 | MB/s | 1.28 | 14.59 | 1.462× |
+| ML-KEM NTT | kNTT/s | 5.46 | 60.37 | 1.507× |
+| BitNet GEMV | MMAC/s | 6.67 | 101.86 | 1.091× |
+| Quicksort | Mkeys/s | 0.19 | 2.94 | 1.077× |
+
+Across these five workloads, CoreMark and Dhrystone, the geometric mean of
+the seven per-MHz ratios is **1.294×**. The A9 delivered higher absolute
+throughput in all seven tests. Ratios use the precision printed in the logs.
+
+## Memory latency
+
 The [memory sweep](bench/linux_bench_suite.c) follows a chain of dependent
 loads. At 16 KiB that chain fits in the L1 data cache. The increase at 64 KiB
 shows the cost of going through the ACP. At 1 MiB the working set also exceeds

@@ -1,0 +1,22 @@
+  Host: Linux 5.10.0-xilinx-v2021.2 armv7l (avnet-digilent-zedboard-2021_2)
+[2] ChaCha20 (RFC8439):    50.63 MB/s | chk=0x08ed3782
+[3] SHA-256 (FIPS180):     14.59 MB/s | h0=0xd604e2aa
+[4] ML-KEM NTT (Kyber):    60.37 kNTT/s | chk=0xde563180
+[5] BitNet 1.58b GEMV:    101.86 MMAC/s | chk=0xffff07a0
+[6] Branchy QSort (16K):    2.94 Mkeys/s | sorted=1
+=== ARM A9 CoreMark ===
+CoreMark Size    : 666
+Total time (secs): 12.673000
+Iterations/Sec   : 2367.237434
+Iterations       : 30000
+Compiler version : GCC11.2.1 20211120
+Compiler flags   : "-O3"
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x5275
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 2367.237434 / GCC11.2.1 20211120 "-O3" / Heap
+=== ARM A9 Dhrystone ===
+Runs: 5000000 | Time: 2.7998 s | Dhrystones/sec: 1785846.9 | DMIPS: 1016.42
